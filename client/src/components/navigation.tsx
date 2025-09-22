@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "wouter";
+import { Truck, Menu } from "lucide-react";
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -19,7 +20,7 @@ export default function Navigation() {
           {/* Logo */}
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <i className="fas fa-shipping-fast text-2xl text-primary mr-2"></i>
+              <Truck className="text-2xl text-primary mr-2" size={24} />
               <span className="text-2xl font-bold text-gray-900">SwiftCourier</span>
             </div>
           </div>
@@ -64,7 +65,7 @@ export default function Navigation() {
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="text-gray-700 hover:text-primary focus:outline-none focus:text-primary"
             >
-              <i className="fas fa-bars text-xl"></i>
+              <Menu className="text-xl" size={20} />
             </button>
           </div>
         </div>
