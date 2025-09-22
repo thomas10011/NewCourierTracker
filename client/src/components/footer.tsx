@@ -75,8 +75,8 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact Info</h4>
             <div className="space-y-2 text-gray-300">
-              <p className="flex items-center"><MapPin className="mr-2" size={16} />123 Logistics Avenue, NY 10001</p>
-              <p className="flex items-center"><Phone className="mr-2" size={16} />+1 (555) 123-4567</p>
+              <p className="flex items-center"><MapPin className="mr-2" size={16} />3401 N. MIAMI, AVE. STE 230 Miami Florida 33127</p>
+              <p className="flex items-center"><Phone className="mr-2" size={16} />+1 (572) 247-4419</p>
               <p className="flex items-center"><Mail className="mr-2" size={16} />info@swiftcoservices.online</p>
             </div>
           </div>

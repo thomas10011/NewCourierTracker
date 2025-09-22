@@ -188,14 +188,14 @@ export default function ContactSection() {
                     <MapPin className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Address</h4>
-                      <p className="text-gray-600">123 Logistics Avenue<br />Business District, NY 10001</p>
+                      <p className="text-gray-600">3401 N. MIAMI, AVE.<br />STE 230 Miami Florida 33127</p>
                     </div>
                   </div>
                   <div className="flex items-start">
                     <Phone className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Phone</h4>
-                      <p className="text-gray-600">+1 (555) 123-4567</p>
+                      <p className="text-gray-600">+1 (572) 247-4419</p>
                     </div>
                   </div>
                   <div className="flex items-start">
