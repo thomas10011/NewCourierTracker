@@ -11,6 +11,7 @@ import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { formatDate, getStatusColor } from "@/lib/utils";
 import type { Package, InsertPackage } from "@shared/schema";
+import { Loader, Truck, LogOut, Package as PackageIcon, Edit, MapPin } from "lucide-react";
 
 export default function AdminDashboard() {
   const [, setLocation] = useLocation();
@@ -182,7 +183,7 @@ export default function AdminDashboard() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <i className="fas fa-spinner fa-spin text-4xl text-primary mb-4"></i>
+          <Loader className="animate-spin text-4xl text-primary mb-4" size={48} />
           <p className="text-gray-600">Loading...</p>
         </div>
       </div>
@@ -199,14 +200,14 @@ export default function AdminDashboard() {
       <div className="bg-white shadow-lg border-b border-gray-200 px-4 py-6">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center">
-            <i className="fas fa-shipping-fast text-2xl text-primary mr-3"></i>
+            <Truck className="text-2xl text-primary mr-3" size={24} />
             <h1 className="text-2xl font-bold text-gray-900">Admin Dashboard</h1>
           </div>
           <Button
             onClick={handleLogout}
             variant="destructive"
           >
-            <i className="fas fa-sign-out-alt mr-2"></i>
+            <LogOut className="mr-2" size={16} />
             Logout
           </Button>
         </div>
@@ -540,12 +541,12 @@ export default function AdminDashboard() {
               <CardContent>
                 {packagesLoading ? (
                   <div className="text-center py-8">
-                    <i className="fas fa-spinner fa-spin text-2xl text-primary mb-2"></i>
+                    <Loader className="animate-spin text-2xl text-primary mb-2" size={24} />
                     <p className="text-gray-600">Loading packages...</p>
                   </div>
                 ) : packages.length === 0 ? (
                   <div className="text-center py-8">
-                    <i className="fas fa-box text-4xl text-gray-300 mb-4"></i>
+                    <PackageIcon className="text-4xl text-gray-300 mb-4" size={48} />
                     <p className="text-gray-600">No packages found. Create your first package above.</p>
                   </div>
                 ) : (
@@ -577,12 +578,12 @@ export default function AdminDashboard() {
                               }}
                               disabled={editingPackage?.id === pkg.id}
                             >
-                              <i className="fas fa-edit"></i>
+                              <Edit size={16} />
                             </Button>
                           </div>
                         </div>
                         <p className="text-sm text-gray-600 mb-2">
-                          <i className="fas fa-map-marker-alt mr-1"></i>
+                          <MapPin className="mr-1" size={16} />
                           {pkg.currentLocation.address}
                         </p>
                         <p className="text-sm text-gray-600 mb-2">

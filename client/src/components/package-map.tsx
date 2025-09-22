@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Map } from "lucide-react";
 
 interface PackageMapProps {
   lat: number;
@@ -95,7 +96,7 @@ export default function PackageMap({ lat, lng, address }: PackageMapProps) {
       {!window.google && (
         <div className="h-full flex items-center justify-center">
           <div className="text-center">
-            <i className="fas fa-map text-4xl text-gray-400 mb-2"></i>
+            <Map className="text-4xl text-gray-400 mb-2" size={48} />
             <p className="text-gray-500">Loading map...</p>
           </div>
         </div>

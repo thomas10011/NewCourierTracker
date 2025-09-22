@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { Truck } from "lucide-react";
 
 export default function AdminLogin() {
   const [, setLocation] = useLocation();
@@ -55,7 +56,7 @@ export default function AdminLogin() {
       <Card className="w-full max-w-md">
         <CardHeader className="text-center">
           <div className="flex items-center justify-center mb-4">
-            <i className="fas fa-shipping-fast text-3xl text-primary mr-3"></i>
+            <Truck className="text-3xl text-primary mr-3" size={32} />
             <span className="text-2xl font-bold text-gray-900">SwiftCourier</span>
           </div>
           <CardTitle className="text-2xl font-bold text-gray-900">Admin Login</CardTitle>

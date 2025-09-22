@@ -6,6 +6,7 @@ import ServicesSection from "@/components/services-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import airplaneImage from "@assets/project-details_1751228254997.jpg";
+import { Clock, Shield, Globe } from "lucide-react";
 
 export default function Home() {
   return (
@@ -33,7 +34,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white/95 backdrop-blur-sm p-8 rounded-xl shadow-lg hover:shadow-xl transition-all hover:bg-white">
               <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-                <i className="fas fa-clock text-2xl text-primary"></i>
+                <Clock className="text-2xl text-primary" size={24} />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">Real-Time Tracking</h3>
               <p className="text-gray-600">Monitor your package journey with live GPS tracking and instant status updates from pickup to delivery.</p>
@@ -41,7 +42,7 @@ export default function Home() {
             
             <div className="bg-white/95 backdrop-blur-sm p-8 rounded-xl shadow-lg hover:shadow-xl transition-all hover:bg-white">
               <div className="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
-                <i className="fas fa-shield-alt text-2xl text-green-600"></i>
+                <Shield className="text-2xl text-green-600" size={24} />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">Secure Delivery</h3>
               <p className="text-gray-600">Your packages are protected with advanced security measures and comprehensive insurance coverage.</p>
@@ -49,7 +50,7 @@ export default function Home() {
             
             <div className="bg-white/95 backdrop-blur-sm p-8 rounded-xl shadow-lg hover:shadow-xl transition-all hover:bg-white">
               <div className="w-16 h-16 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
-                <i className="fas fa-globe text-2xl text-accent"></i>
+                <Globe className="text-2xl text-accent" size={24} />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">Global Network</h3>
               <p className="text-gray-600">Extensive worldwide coverage with local expertise in over 220 countries and territories.</p>
