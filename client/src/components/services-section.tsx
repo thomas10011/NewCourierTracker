@@ -1,8 +1,10 @@
+import { Zap, Globe, ShoppingCart, Truck, Warehouse, Link, Check } from "lucide-react";
+
 export default function ServicesSection() {
   const services = [
     {
       title: "Express Delivery",
-      icon: "fas fa-bolt",
+      icon: Zap,
       description: "Same-day and overnight delivery options for urgent shipments with guaranteed time-definite service.",
       features: ["Same-day delivery", "Next-day delivery", "Time-definite options"],
       gradient: true,
@@ -10,7 +12,7 @@ export default function ServicesSection() {
     },
     {
       title: "International Shipping",
-      icon: "fas fa-globe",
+      icon: Globe,
       description: "Worldwide shipping with customs clearance support and international tracking capabilities.",
       features: ["220+ countries", "Customs support", "Duty management"],
       gradient: false,
@@ -18,7 +20,7 @@ export default function ServicesSection() {
     },
     {
       title: "E-commerce Solutions",
-      icon: "fas fa-shopping-cart",
+      icon: ShoppingCart,
       description: "Integrated shipping solutions for online businesses with API integration and bulk shipping.",
       features: ["API integration", "Bulk shipping", "Returns management"],
       gradient: false,
@@ -26,7 +28,7 @@ export default function ServicesSection() {
     },
     {
       title: "Freight Services",
-      icon: "fas fa-truck",
+      icon: Truck,
       description: "Heavy and oversized shipment solutions with specialized handling and equipment.",
       features: ["LTL & FTL options", "Specialized handling", "White glove service"],
       gradient: false,
@@ -34,7 +36,7 @@ export default function ServicesSection() {
     },
     {
       title: "Warehousing",
-      icon: "fas fa-warehouse",
+      icon: Warehouse,
       description: "Secure storage and distribution services with inventory management and fulfillment.",
       features: ["Secure storage", "Inventory management", "Pick & pack services"],
       gradient: false,
@@ -42,7 +44,7 @@ export default function ServicesSection() {
     },
     {
       title: "Supply Chain Management",
-      icon: "fas fa-link",
+      icon: Link,
       description: "End-to-end supply chain optimization with analytics and strategic consulting services.",
       features: ["Chain optimization", "Analytics & reporting", "Strategic consulting"],
       gradient: true,
@@ -70,7 +72,7 @@ export default function ServicesSection() {
                   : "bg-white border-2 border-gray-100 hover:shadow-xl transition-shadow"
               }`}
             >
-              <i className="fas fa-truck text-4xl mb-6 text-[#004182]"></i>
+              <service.icon size={48} className="text-4xl mb-6 text-[#004182]" />
               <h3 className={`text-xl font-bold mb-4 ${
                 service.gradient ? "text-white" : "text-gray-900"
               }`}>
@@ -86,9 +88,9 @@ export default function ServicesSection() {
               }`}>
                 {service.features.map((feature, featureIndex) => (
                   <li key={featureIndex}>
-                    <i className={`fas fa-check mr-2 ${
+                    <Check size={16} className={`mr-2 ${
                       service.gradient ? "text-white" : "text-green-600"
-                    }`}></i>
+                    }`} />
                     {feature}
                   </li>
                 ))}

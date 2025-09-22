@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { Search } from "lucide-react";
 
 export default function HeroSection() {
   const [trackingNumber, setTrackingNumber] = useState("");
@@ -106,7 +107,7 @@ export default function HeroSection() {
             disabled={isLoading}
             className="bg-primary hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors flex items-center justify-center"
           >
-            <i className="fas fa-search mr-2"></i>
+            <Search className="mr-2" size={16} />
             {isLoading ? 'Searching...' : 'Track Now'}
           </Button>
         </div>

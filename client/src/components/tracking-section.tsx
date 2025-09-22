@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { formatDate, getStatusColor } from "@/lib/utils";
+import { Search, CheckCircle, Image, MapPin, Map, StickyNote } from "lucide-react";
 
 import type { Package } from "@shared/schema";
 
@@ -86,7 +87,7 @@ export default function TrackingSection() {
                 disabled={isLoading}
                 className="bg-primary hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
               >
-                <i className="fas fa-search mr-2"></i>
+                <Search className="mr-2" size={16} />
                 {isLoading ? 'Searching...' : 'Search'}
               </Button>
             </div>
@@ -104,7 +105,7 @@ export default function TrackingSection() {
                 </h3>
                 <div className="flex items-center">
                   <Badge className={getStatusColor(packageData.status)}>
-                    <i className="fas fa-check-circle mr-2"></i>
+                    <CheckCircle className="mr-2" size={16} />
                     {packageData.status}
                   </Badge>
                 </div>
@@ -175,7 +176,7 @@ export default function TrackingSection() {
                     />
                   ) : (
                     <div className="text-gray-400">
-                      <i className="fas fa-image text-4xl mb-2"></i>
+                      <Image className="text-4xl mb-2" size={48} />
                       <p>No photo available</p>
                     </div>
                   )}
@@ -188,7 +189,7 @@ export default function TrackingSection() {
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Current Location</h4>
               <div className="bg-gray-50 p-4 rounded-lg mb-4">
                 <div className="flex items-center mb-2">
-                  <i className="fas fa-map-marker-alt text-primary mr-2"></i>
+                  <MapPin className="text-primary mr-2" size={16} />
                   <span className="font-medium">{packageData.currentLocation.address}</span>
                 </div>
                 <p className="text-sm text-gray-600">
@@ -199,7 +200,7 @@ export default function TrackingSection() {
               {/* Location Information */}
               <div className="bg-gray-100 p-4 rounded-lg">
                 <div className="text-center text-gray-600">
-                  <i className="fas fa-map text-4xl mb-2"></i>
+                  <Map className="text-4xl mb-2" size={48} />
                   <p>Map feature temporarily disabled</p>
                 </div>
               </div>
@@ -208,7 +209,7 @@ export default function TrackingSection() {
             {/* Admin Notes */}
             <div className="bg-blue-50 p-6 rounded-lg">
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                <i className="fas fa-sticky-note text-primary mr-2"></i>
+                <StickyNote className="text-primary mr-2" size={16} />
                 Tracking Notes
               </h4>
               <p className="text-gray-700">{packageData.adminNotes}</p>
@@ -219,7 +220,7 @@ export default function TrackingSection() {
         {/* No Results Message */}
         {showNoResults && (
           <div className="text-center py-12">
-            <i className="fas fa-search text-6xl text-gray-300 mb-4"></i>
+            <Search className="text-6xl text-gray-300 mb-4" size={72} />
             <h3 className="text-xl font-semibold text-gray-900 mb-2">Package Not Found</h3>
             <p className="text-gray-600">Please check your tracking number and try again.</p>
           </div>

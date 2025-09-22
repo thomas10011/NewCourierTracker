@@ -8,6 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { insertContactSchema } from "@shared/schema";
 import deliveryImage from "@assets/slide-2_1751228855864.jpg";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -184,28 +185,28 @@ export default function ContactSection() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Get in Touch</h3>
                 <div className="space-y-6">
                   <div className="flex items-start">
-                    <i className="fas fa-map-marker-alt text-2xl text-primary mr-4 mt-1"></i>
+                    <MapPin className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Address</h4>
                       <p className="text-gray-600">123 Logistics Avenue<br />Business District, NY 10001</p>
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <i className="fas fa-phone text-2xl text-primary mr-4 mt-1"></i>
+                    <Phone className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Phone</h4>
                       <p className="text-gray-600">+1 (555) 123-4567</p>
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <i className="fas fa-envelope text-2xl text-primary mr-4 mt-1"></i>
+                    <Mail className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Email</h4>
                       <p className="text-gray-600">info@swiftcoservices.online</p>
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <i className="fas fa-clock text-2xl text-primary mr-4 mt-1"></i>
+                    <Clock className="text-2xl text-primary mr-4 mt-1" size={24} />
                     <div>
                       <h4 className="font-semibold text-gray-900">Business Hours</h4>
                       <p className="text-gray-600">Monday - Friday: 8:00 AM - 6:00 PM<br />Saturday: 9:00 AM - 2:00 PM</p>
