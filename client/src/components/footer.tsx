@@ -1,3 +1,5 @@
+import { Truck, Facebook, Twitter, Linkedin, Instagram, MapPin, Phone, Mail } from "lucide-react";
+
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -13,15 +15,15 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center mb-4">
-              <i className="fas fa-shipping-fast text-2xl text-accent mr-2"></i>
+              <Truck className="text-2xl text-accent mr-2" size={24} />
               <span className="text-2xl font-bold">SwiftCourier</span>
             </div>
             <p className="text-gray-300 mb-4">Your trusted partner for fast, reliable, and secure package delivery worldwide.</p>
             <div className="flex space-x-4">
-              <a href="#" className="text-gray-300 hover:text-accent"><i className="fab fa-facebook text-xl"></i></a>
-              <a href="#" className="text-gray-300 hover:text-accent"><i className="fab fa-twitter text-xl"></i></a>
-              <a href="#" className="text-gray-300 hover:text-accent"><i className="fab fa-linkedin text-xl"></i></a>
-              <a href="#" className="text-gray-300 hover:text-accent"><i className="fab fa-instagram text-xl"></i></a>
+              <a href="#" className="text-gray-300 hover:text-accent"><Facebook className="text-xl" size={20} /></a>
+              <a href="#" className="text-gray-300 hover:text-accent"><Twitter className="text-xl" size={20} /></a>
+              <a href="#" className="text-gray-300 hover:text-accent"><Linkedin className="text-xl" size={20} /></a>
+              <a href="#" className="text-gray-300 hover:text-accent"><Instagram className="text-xl" size={20} /></a>
             </div>
           </div>
 
@@ -73,9 +75,9 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact Info</h4>
             <div className="space-y-2 text-gray-300">
-              <p><i className="fas fa-map-marker-alt mr-2"></i>123 Logistics Avenue, NY 10001</p>
-              <p><i className="fas fa-phone mr-2"></i>+1 (555) 123-4567</p>
-              <p><i className="fas fa-envelope mr-2"></i>info@swiftcoservices.online</p>
+              <p className="flex items-center"><MapPin className="mr-2" size={16} />123 Logistics Avenue, NY 10001</p>
+              <p className="flex items-center"><Phone className="mr-2" size={16} />+1 (555) 123-4567</p>
+              <p className="flex items-center"><Mail className="mr-2" size={16} />info@swiftcoservices.online</p>
             </div>
           </div>
         </div>
